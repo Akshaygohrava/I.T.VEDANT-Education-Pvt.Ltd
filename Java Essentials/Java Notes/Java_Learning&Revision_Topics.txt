@@ -220,15 +220,18 @@ SQL :- Find Third Highest Salary, 5-10 Topic Question EveryDay
 
 Steps To razorpay Payment Integration
 Steps To JWT Authentication
-Role based Authorizaion,
+Role based Authorizaion, and Authentication
 Spring Security,
-MultiThreading,Concurrency,SpringBoot, MySQL,Git
+MultiThreading, Concurrency, SpringBoot, MySQL, Git
+JSP Servlet, JDBC , Spring, Spring AI, Hibernate, SpringBoot, RAG , Agentic AI , Vector Databases 
 
 
 JAVA PROJECT :-
 1. Java Calculator   // Take Reference From Youtube , AI to Understand Logic and Build The Same ....
 2. Java Console Based Quiz App
 3. Java Console Based Banking Management System
+4. Bank Account
+5. Student Report ects 
 
 
 Garbage Collection is Java's automatic process of finding and freeing memory occupied by objects,

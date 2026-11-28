@@ -47,6 +47,11 @@ For Backend Deployed On Render : First make Docker file for SpringBoot / Backend
 * Can add Environment Variable later or first , Create Postgre Database on Render, Nova, Railway or any service, 
 * add Environment varibles, like ,   and Deploy It after complete Log in 3-10 its deployed , now backend link is live ,
                                      * Calls that link apis , instead for localhost:8080, for production ... 
+
+****** Connect Backend To Database *********
+Add Environment Varibles to Backend later or first 
+Important : database url, username , password and below key:value , keys are in Backend and values from Database url ,username, password 
+
 * 1. Database URL
 Key:
 text
@@ -54,6 +59,7 @@ SPRING_DATASOURCE_URL
 Value:
 text
 jdbc:postgresql://dpg-dbloi5t9fdbs73cc74g0-a:5432/luminavibe
+jdbc:postgresql://ep-autumn-dew-bfp31m9z-pooler.c-5.us-west-2.aws.neon.tech:5432/luminavibe?user=neondb_owner&password=npg_5O7mgXQwRoSv&sslmode=require
 2. Database Username
 Key:
 text
@@ -94,4 +100,14 @@ Click Save Changes at the bottom of the Environment tab.
 Render will trigger a new deployment.
 Open the Logs tab: You should see Spring Boot connect to PostgreSQL (dpg-dbloi5t9fdbs73cc74g0-a:5432/luminavibe), create the tables, and start Tomcat on Render's assigned port!
 
+LuminaVibe - Social Media App
+Render :
+jdbc:postgresql://dpg-dbloi5t9fdbs73cc74g0-a:5432/luminavibe
+Neon :
+postgresql://neondb_owner:npg_d8TLQoBm2Hpt@ep-lucky-salad-aoiqj53t-pooler.c-2.ap-southeast-1.aws.neon.tech/luminavibe?sslmode=require&channel_binding=require
 
+LuminaVibe Database - Previous URLs - Changes as per latest Data 
+jdbc:postgresql://ep-lucky-salad-aoiqj53t-pooler.c-2.ap-southeast-1.aws.neon.tech:5432/luminavibe?user=neondb_owner&password=npg_d8TLQoBm2Hpt&sslmode=require
+jdbc:postgresql://ep-still-term-arc60tbn-pooler.c-4.us-west-2.aws.neon.tech:5432/luminavibe?user=neondb_owner&password=npg_clqxgO9Gvj3f&sslmode=require
+
+jdbc:postgresql://ep-autumn-dew-bfp31m9z-pooler.c-5.us-west-2.aws.neon.tech:5432/luminavibe?user=neondb_owner&password=npg_5O7mgXQwRoSv&sslmode=require
