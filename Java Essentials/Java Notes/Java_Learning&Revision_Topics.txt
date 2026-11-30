@@ -232,6 +232,8 @@ JAVA PROJECT :-
 3. Java Console Based Banking Management System
 4. Bank Account
 5. Student Report ects 
+* Built Projects As Many as Possible , to Gain Real Exposure to Java 
+* Java Projects , JDBC Projects , JSP Servelet, Spring ,SpringBoot, Spring AI ....Projects
 
 
 Garbage Collection is Java's automatic process of finding and freeing memory occupied by objects,
