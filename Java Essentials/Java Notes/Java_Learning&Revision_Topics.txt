@@ -20,7 +20,7 @@ Java Topics Learned & Learning and Need Revision Every Months !
 11. MultiThreading 20/6, JDBC
 12. Spring Boot
 
-October Revision 2026 
+Revision : October 2026 , 1 December 2026 - All Topics From Java Mastery Repo - 2HR 
 
 Got it — resetting numbers for Interview Questions and DSA sections:
 
@@ -239,5 +239,10 @@ JAVA PROJECT :-
 Garbage Collection is Java's automatic process of finding and freeing memory occupied by objects,
  that are no longer used by the program. You don't manually free memory (unlike C/C++) — the JVM does it for you
  
+Topic Stills Needs To Cover and Revise :
+reduce(),
 
+record,
+
+virtual threads,
 

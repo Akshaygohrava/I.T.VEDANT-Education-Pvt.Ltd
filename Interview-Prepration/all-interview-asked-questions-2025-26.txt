@@ -315,24 +315,16 @@ How To Revising :- Start with Language, Libary , FrameWork, DSA, System Design
 7	Put it in CV as System Design
 
 💡 Key Takeaways from Your Notes
+
 "Never tell that I'm still learning — say 'I don't know' instead. Otherwise they will tell you to complete the course first, then apply."
-
 "Before telling any answer in yes or no — think for 5-10 seconds."
-
 "Start with Good Afternoon, end with Thank You."
-
 "Give proper Myself — not half."
-
 "Sit straight, don't move too much, whole face-to-face communication until interview ends."
-
 "Be on time — leave 2-3 hours before, reach 10 minutes before interview."
-
 "Keep 2 CVs ready, cash ready, get out early."
-
 "Go for every interview opportunity — even if not selected."
-
 "Keep fast learning skills — still not completed Java!"
-
 Total Questions Listed: 115+ (excluding System Design topics)
 
 
@@ -340,15 +332,9 @@ What actually matters more than the title
 Recruiters care far more about:
 
 What you built — concrete projects, features, tech stack.
-
 Impact — "Reduced API latency by 30%," "Shipped X feature used by N users."
-
 Skills — languages, frameworks, tools.
-
 Example bullet:
-
 Software Engineer Intern — [ShowStopper] (Summer 2026)
-
 Built a REST API in Node.js handling 10k+ daily requests
-
 Reduced page load time by 40% by optimizing React components
