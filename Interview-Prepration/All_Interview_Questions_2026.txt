@@ -1,0 +1,199 @@
+HTML
+1. What is HTML?
+2. Which tag is used to add external CSS and JS files in HTML?
+3. How to link CSS and JavaScript files?
+4. Why use React over simple HTML, CSS files? Even we can make SPA from HTML, CSS?
+5. Why use React over HTML, CSS, JS for Single Page Application?
+
+CSS
+1. What is Box Model? Find margin, padding of box by inspect?
+2. If margin-bottom 10px and margin-top of below box 20px, then gap between them in px?
+3. Types of selector, id, class using . or #?
+4. To color the paragraph which property is used?
+5. What is Flex?
+6. What is Grid? Difference between Grid and Flex?
+7. What are Media Queries?
+8. What is z-index, positions, and uses?
+9. How to implement responsive design?
+10. What are breakpoints?
+
+JavaScript
+1. What is JavaScript?
+2. Difference between let, var and const?
+3. What are Events in JS? Event Handling?
+4. What is Event Propagation? Event Capturing and Event Bubbling?
+5. What is Callback Function?
+6. What are Promises? All states, types, difference?
+7. Difference between map() and for loop?
+8. Difference between forEach() and for loop?
+9. Difference between for and while loop?
+10. Difference between for and switch?
+11. Use of map() method? Example?
+12. What is filter() method? Uses?
+13. What is reduce() method? Uses?
+14. Call any free API - how to fetch API? Write code with async try-catch?
+15. Create for loop, print 10 to 1?
+16. In loop, if 6 then continue and break - output?
+17. If function created above loop and then function call, then result?
+18. What is DOM in JS?
+19. What is Predicate?
+20. What is jQuery?
+21. What is Build in npm? What is dist folder in Vite? Use case?
+22. Difference between Synchronous and Asynchronous?
+23. Difference between Java and JavaScript?
+
+React
+1. What is React?
+2. What are React Hooks?
+3. What is useState Hook?
+4. What is useEffect Hook? Uses except API fetching? Main uses with example?
+5. Difference between useState and useEffect?
+6. What is useReducer?
+7. Difference between State and Props?
+8. How do you handle States in React?
+9. What is Context API? Implementation? How to pass data between components using Context API?
+10. What are Components? What is JSX?
+11. What is Virtual DOM? DOM in React?
+12. What is React.memo? Difference between React.memo and useMemo? Uses?
+13. What is useCallback? Uses?
+14. What is useRef? Uses?
+15. What is useSelector Hook?
+16. What is Redux? State management tool?
+17. What is Lazy Loading?
+18. Difference between React and Next.js? What is Next.js?
+19. How to fetch APIs in React? Where is your APIs calling in frontend?
+20. How Full Stack works?
+21. Assignment: Design Dice Game in React, select number 1-6, click dice, same number +5 else -2, max score 20 redirect to winner page?
+
+Java
+1. What is Java? Which Java versions you know?
+2. Difference between JDK, JVM, JRE?
+3. What is OOPs? 4 Pillars of OOPs, explain all with examples?
+4. What is Class and Object?
+5. What is Encapsulation? How implemented in your project? Create BankAccount class, private int balance, access through getter and setter?
+6. What is Abstraction? How to achieve Abstraction? How Abstract Class differ than Interface? How Interface achieve 100% Abstraction?
+7. Difference between Abstract Class and Interface?
+8. Difference between Method Overloading and Overriding?
+9. Difference between Runtime and Compile-time Polymorphism?
+10. Types of Inheritance? Difference?
+11. How we can achieve Multiple Inheritance?
+12. What is Interface?
+13. Difference between == and .equals()?
+14. Difference between hashCode() and equals()?
+15. What is String? What is String Pool? "hello" == "he" + "llo" output?
+16. Difference between String and StringBuilder?
+17. What is Wrapper Class?
+18. What is Immutable Class?
+19. What is static keyword?
+20. What is JSP, Servlet?
+21. What is Collection Framework? What is Collection?
+22. Difference between ArrayList and LinkedList?
+23. Difference between LinkedList and HashMap / HashTree?
+24. What is LinkedList? Maps in Collections? Write LinkedList and add 5 items?
+25. How many ways to get all values? Iterate loops, using Collection, Iterable?
+26. Difference between HashSet and TreeSet?
+27. What are Generics?
+28. Java 8 Features? Lambda Expression what and uses? Functional Interface? Optional Class?
+29. What is Exception? Exception Handling? Checked and Unchecked Exceptions difference?
+30. What is try-with-resources?
+31. What is Multithreading? What is run() method do in Multithreading? Threads Deadlock?
+32. Types of Java Memory? Heap in Java? Memory Cache?
+33. What is Garbage Collection in Java?
+34. If you have 10 switch case, what if you have 1000, is it okay? How handle them?
+35. stream.filter(n%2==0).reduce(0, sum) result? Collection output size(), get(0)?
+
+Spring Boot
+1. What is Spring Boot? Which Spring Boot version you worked on?
+2. Difference between Spring and Spring Boot?
+3. Difference between Spring, Spring Boot, Spring MVC?
+4. What is Spring MVC? MVC Architecture?
+5. What is Dependency Injection? How to add dependency?
+6. What is IoC Container? Uses?
+7. Tell any 10 annotations used in Spring Boot?
+8. What is @Bean, @Autowired, @Qualifier annotation? Uses and how works?
+9. What is @Service, @Repository, @Component annotations do and uses?
+10. Difference between @RestController and @Controller? Can I put @Controller in @RestController?
+11. Difference between @PathVariable and @RequestParam?
+12. What is @RequestBody?
+13. What is Entity? Repository? Uses of Services?
+14. What is @GeneratedValue?
+15. What is Hibernate? Spring Boot and Hibernate?
+16. How to Create an API, Explain it? Explain Backend Model, How Backend flow works in Spring Boot?
+17. What is REST API? If customer wants to change email, PUT or PATCH?
+18. Give five sentences about Spring Security?
+19. Difference between Authentication and Authorization? Types of Authentication?
+20. Difference between JWT, OAuth and Session Authentication?
+21. Did you add JWT Auth? How JWT token works? Where is JWT token store? How refresh and access token works?
+22. Authentication, password encryption, how do you add it to encrypt password?
+23. What is Global Exception Handling?
+24. What is Middleware?
+25. Did you work on Business Logic, except REST API?
+26. Where did you apply Multithreading, OOPs in your project in Spring Boot?
+27. Difference between Microservices and Monolithic Architecture? What we will use in CRM application?
+28. How to scale 5000 users in project?
+
+MySQL / SQL
+1. What are Constraints?
+2. Types of Joins? Explain all types? Difference between LEFT JOIN and RIGHT JOIN, case scenario?
+3. What are Views? Types of Views?
+4. What are Indexes? Why use Indexes?
+5. What is Stored Procedure? Write query?
+6. HAVING and GROUP BY clause? What is GROUP BY?
+7. What is Trigger?
+8. Alter - how to add column in table? Write query?
+9. Find 2nd highest salary using subquery? 7th highest salary?
+10. What are Aggregate Functions?
+11. Types of DDL, DML?
+12. What is Normalisation?
+13. What is LIMIT and OFFSET?
+14. What are ACID Properties?
+15. Find id, name join column where only from IT department?
+16. Find number of employees from employees table?
+17. Difference between DELETE and TRUNCATE? Can i use WHERE in TRUNCATE?
+18. What is DISTINCT?
+19. Relationship: OneToMany, ManyToOne, all how implement in SQL tables, give examples?
+20. Write query to create table employee, emp_id as primary key, emp_name, insert data, create emp_detail table and link to employee table with foreign key?
+21. Difference between SQL and NoSQL?
+22. What is Cache in SQL? What is B-Tree?
+
+DSA / Coding
+1. Find first non-repeating character in "aabbccddeff"?
+2. Find all Non Repeating Characters in String s = "Programming", without using built-in methods?
+3. Sort array in alphabetical order?
+4. In array = [1,2,5,7,8,6,1,2,4,5], find distinct values length? Find distinct values and length using Streams?
+5. Write program of Fibonacci Series?
+6. Write program to reverse String with and without Collection?
+7. Find highest number from array?
+8. Write program to check number is Prime, from user input?
+9. Armstrong Number?
+10. Draw pattern pyramid * ** *** ?
+11. Two Sum?
+12. Valid Parentheses (check balance)?
+13. Design a LRU Cache?
+14. Convert ArrayList of Integer into Map?
+15. Handle Exception - class Car, startEngine try-catch, runEngine while true ++engineLoad, if engineLoad > 100 throw exception?
+16. Eliminate String starts with "Emp" from List.of("Emp_Vinay", "Admin_Akshay", "Manager_Rahul") using Stream?
+17. Sentence = "Java is the best programming language in this world", make 3,6,9 word to ***, make even length words swap first and last letter e.g. best = tesb?
+18. Find Bugs and Fix Code - Student Report class, highest mark, failed student <40, avg marks?
+19. A cake wanted 8 pieces in 3 cuts, how make it?
+
+HR / Project / Other
+1. Tell Me About Yourself / Introduce Yourself?
+2. Family background?
+3. Explain your project, role, contribution, workflow, tech stack, deployment, features?
+4. How you used OOPs in your project? Find weakness in project, message not encrypted?
+5. Internship experience and stipend?
+6. Tell me about Hackathon winning experience?
+7. Why you want to join us? Why did you choose Java?
+8. Did you work in Scrum / Agile environment?
+9. If your teammate not present what you will do?
+10. How do you handle if 2 user, one request failed and another approved simultaneously?
+11. Angular, Docker, Kubernetes, AWS worked? What is Angular and Docker and uses?
+12. How many projects you deployed on AWS?
+13. How to Optimise Website Performance, fast and smooth scrolling?
+14. Payment Gateway - Razorpay?
+15. Call APIs get and post in Postman?
+16. Expected CTC? Travel issue? 9 hours work?
+17. Do you have questions for us?
+18. Aptitude: 120m train runs in 9s, speed? Person A 8hr, Person B 12hr, together how much time?
+19. What is AI? - Group Discussion

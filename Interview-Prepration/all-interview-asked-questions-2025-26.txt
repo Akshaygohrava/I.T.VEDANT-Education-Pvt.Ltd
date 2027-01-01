@@ -312,7 +312,6 @@ How To Revising :- Start with Language, Libary , FrameWork, DSA, System Design
 4	Rate Limiter
 5	How to Scale Apps from 5000 to 50,000 users
 6	Redis (one of the ways)
-7	Put it in CV as System Design
 
 💡 Key Takeaways from Your Notes
 
@@ -324,7 +323,7 @@ How To Revising :- Start with Language, Libary , FrameWork, DSA, System Design
 "Be on time — leave 2-3 hours before, reach 10 minutes before interview."
 "Keep 2 CVs ready, cash ready, get out early."
 "Go for every interview opportunity — even if not selected."
-"Keep fast learning skills — still not completed Java!"
+"Keep fast learning skills — "
 Total Questions Listed: 115+ (excluding System Design topics)
 
 
